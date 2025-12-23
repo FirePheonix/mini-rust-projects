@@ -1,0 +1,3 @@
+User: hey there.
+GPT: Hello! How can I assist you today?
+
